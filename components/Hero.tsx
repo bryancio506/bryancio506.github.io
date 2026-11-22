@@ -30,6 +30,34 @@ export default function Hero() {
           {heroIntro}
         </p>
 
+        <a
+          href="/llm-topography/"
+          className="group mt-10 flex max-w-2xl items-center gap-4 rounded-2xl border border-line bg-soft/70 p-3 pr-5 backdrop-blur transition-colors hover:border-accent"
+        >
+          <video
+            src="/projects/llm-topography.mp4"
+            poster="/projects/llm-topography-poster.jpg"
+            autoPlay
+            loop
+            muted
+            playsInline
+            preload="metadata"
+            className="h-20 w-20 shrink-0 rounded-xl object-cover sm:h-24 sm:w-24"
+          />
+          <span className="min-w-0">
+            <span className="eyebrow text-accent">New · Interactive lab</span>
+            <span className="mt-1 block text-base font-semibold tracking-tight text-ink sm:text-lg">
+              LLM Topography: a 3D map of which model to use
+            </span>
+            <span className="mt-0.5 block text-sm text-ink-muted">
+              Route a prompt across plains, hills and summits and see what it saves.{' '}
+              <span className="whitespace-nowrap text-accent">
+                Try it <span className="inline-block transition-transform group-hover:translate-x-0.5">→</span>
+              </span>
+            </span>
+          </span>
+        </a>
+
         <div className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-4 border-t border-line pt-8">
           <Metric value={profile.yearsExp} label="years building" />
           <Divider />

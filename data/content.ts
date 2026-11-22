@@ -182,6 +182,7 @@ export type Project = {
   image?: string;
   video?: string; // autoplaying muted loop preview (with an image too: cover first, then the video)
   poster?: string; // still frame shown before/while the video loads
+  objectPosition?: string; // CSS object-position for the visual, when the default crop cuts the subject
   link?: { href: string; label: string };
   featured?: boolean; // spans the full grid width with a wide visual
 };
@@ -223,7 +224,9 @@ export const projects: Project[] = [
     stack: ['TypeScript', 'React', 'Three.js', 'Next.js', 'Playwright', 'FFmpeg'],
     video: '/projects/llm-topography.mp4',
     poster: '/projects/llm-topography-poster.jpg',
+    objectPosition: 'center 30%', // square video in a 16:9 frame: keep the summit in view
     link: { href: '/llm-topography/', label: 'Open the planner' },
+    featured: true,
   },
   {
     title: 'Crossroads Bridge',

@@ -82,6 +82,7 @@ function ProjectCard({ p, index }: { p: Project; index: number }) {
             muted
             playsInline
             preload="metadata"
+            style={p.objectPosition ? { objectPosition: p.objectPosition } : undefined}
             className="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]"
           />
         ) : p.image ? (
@@ -145,8 +146,7 @@ function ProjectCard({ p, index }: { p: Project; index: number }) {
         {p.link && (
           <a
             href={p.link.href}
-            target="_blank"
-            rel="noreferrer"
+            {...(p.link.href.startsWith('http') ? { target: '_blank', rel: 'noreferrer' } : {})}
             className="link-underline mt-6 inline-flex w-fit items-center gap-1.5 text-sm text-accent"
           >
             {p.link.label}

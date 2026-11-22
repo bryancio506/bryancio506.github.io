@@ -3,6 +3,7 @@ import { profile } from '@/data/content';
 
 const links = [
   { href: '/#projects', label: 'Work' },
+  { href: '/llm-topography/', label: 'Lab', isNew: true },
   { href: '/#experience', label: 'Experience' },
   { href: '/#about', label: 'About' },
   { href: '/#contact', label: 'Contact' },
@@ -24,6 +25,7 @@ export default function Nav() {
                   className="rounded-full px-3 py-1.5 text-sm text-ink-soft transition-colors hover:text-ink"
                 >
                   {l.label}
+                  {l.isNew && <span className="ml-1.5 inline-block h-1.5 w-1.5 -translate-y-0.5 rounded-full bg-accent" />}
                 </a>
               </li>
             ))}
