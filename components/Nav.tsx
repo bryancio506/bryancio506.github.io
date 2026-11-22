@@ -2,17 +2,17 @@ import ThemeToggle from './ThemeToggle';
 import { profile } from '@/data/content';
 
 const links = [
-  { href: '#projects', label: 'Work' },
-  { href: '#experience', label: 'Experience' },
-  { href: '#about', label: 'About' },
-  { href: '#contact', label: 'Contact' },
+  { href: '/#projects', label: 'Work' },
+  { href: '/#experience', label: 'Experience' },
+  { href: '/#about', label: 'About' },
+  { href: '/#contact', label: 'Contact' },
 ];
 
 export default function Nav() {
   return (
     <header className="sticky top-0 z-50 border-b border-line bg-base/80 backdrop-blur-md">
       <nav className="shell flex h-16 items-center justify-between">
-        <a href="#top" className="font-mono text-sm font-medium tracking-tight text-ink">
+        <a href="/#top" className="font-mono text-sm font-medium tracking-tight text-ink">
           BR<span className="text-accent">.</span>
         </a>
         <div className="flex items-center gap-1 sm:gap-2">

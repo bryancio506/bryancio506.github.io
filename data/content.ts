@@ -208,6 +208,24 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    title: 'LLM Topography',
+    context: 'Interactive 3D lab · multi-altitude LLM routing',
+    year: '2026',
+    role: 'Personal project',
+    description:
+      'A 3D map of which model to use. Altitude is cognitive effort: plains for greetings and classification, hills for drafting, mountains for formulas and extraction, summits for QA and hard bugs. A workflow is drawn as a route that only climbs to a reasoning model on the step that needs it, with the cost of the route compared against sending everything to one large model.',
+    highlights: [
+      'Procedural terrain, contour lines and animated routes in Three.js',
+      'Preset agent pipelines (WhatsApp + invoices, QA, Excel/BI) and a free-text router',
+      'Runs fully client-side on GitHub Pages, no API calls',
+      'A ?demo=true mode recorded with Playwright into the looping video above',
+    ],
+    stack: ['TypeScript', 'React', 'Three.js', 'Next.js', 'Playwright', 'FFmpeg'],
+    video: '/projects/llm-topography.mp4',
+    poster: '/projects/llm-topography-poster.jpg',
+    link: { href: '/llm-topography/', label: 'Open the planner' },
+  },
+  {
     title: 'Crossroads Bridge',
     context: 'Lovable app ↔ WordPress / PHP integration',
     year: '2026',
