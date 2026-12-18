@@ -18,6 +18,17 @@ export default function Footer() {
           <a href="#top" className="transition-colors hover:text-ink">
             Back to top ↑
           </a>
+          <a
+            href="/guia/"
+            aria-label="Private area"
+            title="Private"
+            className="grid h-7 w-7 place-items-center rounded-full border border-line text-ink-muted transition-colors hover:border-accent hover:text-accent"
+          >
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+              <rect x="5" y="11" width="14" height="10" rx="2" />
+              <path d="M8 11V7a4 4 0 0 1 8 0v4" />
+            </svg>
+          </a>
         </div>
       </div>
     </footer>
